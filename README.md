@@ -178,7 +178,7 @@ flowchart LR
 ## 🚀 Getting started
 
 ### Prerequisites
-- **Node.js 22+**
+- **Node.js 22+** (check with `node --version`)
 - **Windows** (automation features use PowerShell)
 - At least one free API key (see below)
 
