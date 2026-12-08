@@ -238,6 +238,17 @@ Then open **http://localhost:3000** — or grab your phone and visit `http://<yo
 
 > If port 3000 is already in use, Chitti automatically falls back to another free port, so use that port in the URLs above.
 
+### Run with Docker (server only)
+
+The `Dockerfile` builds the UI and runs just the Express server (no Electron tray). `.dockerignore` keeps `.env` out of the image, so pass your keys at run time:
+
+```bash
+docker build -t chitti .
+docker run --rm -p 3000:3000 --env-file .env chitti
+```
+
+> PC automation uses PowerShell, so those commands only work when the server runs on Windows, not inside the Linux container.
+
 ---
 
 ## 📦 Building distributables
